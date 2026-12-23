@@ -4,6 +4,10 @@ A mobile app for discovering Ayurvedic herbs, tracking the ones you grow and tes
 
 **[Live demo](https://viratgupta13.github.io/herbal-garden/)** · **[Open the app directly](https://viratgupta13.github.io/herbal-garden/app/)**
 
+[![Watch the Herbal Garden video (51 seconds, with sound)](docs/video-cover.jpg)](docs/video.mp4)
+
+*Click to watch: Herbal Garden in 51 seconds, with sound.*
+
 <p>
   <img src="docs/img/2-home.jpg" width="23%" alt="Home">
   <img src="docs/img/3-detail.jpg" width="23%" alt="Herb details">
